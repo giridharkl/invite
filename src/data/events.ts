@@ -24,35 +24,35 @@ const EXISTING_EVENTS: WeddingEvent[] = [
     id: "haldi",
     icon: "🌻",
     name: "Haldi",
-    when: "Sunday, 29 Nov 2026\n10 AM – 3 PM",
+    when: "Thursday, 25 Feb 2027\n10 AM – 3 PM",
     where: "The backyard, Farmhouse Collective",
   },
   {
     id: "varapooje",
     icon: "🪔",
     name: "Varapooje",
-    when: "Saturday, 5 Dec 2026\n11 AM",
+    when: "Thursday, 25 Feb 2027\n11 AM",
     where: "Sindhoor Convention Hall, JP Nagar",
   },
   {
     id: "sangeeth",
     icon: "🎶",
     name: "Sangeeth",
-    when: "Saturday, 5 Dec 2026\n5 PM",
+    when: "Thursday, 25 Feb 2027\n5 PM",
     where: "Sindhoor Convention Hall, JP Nagar",
   },
   {
     id: "muhurtham",
     icon: "🕉️",
     name: "Muhurtham",
-    when: "Sunday, 6 Dec 2026\nOonjal Ceremony · 6:30 AM\nMuhurtham · 8:44 AM",
+    when: "Thursday, 25 Feb 2027\nOonjal Ceremony · 6:30 AM\nMuhurtham · 8:44 AM",
     where: "Sindhoor Convention Hall, JP Nagar",
   },
   {
     id: "reception",
     icon: "✨",
     name: "Reception",
-    when: "Sunday, 6 Dec 2026\n6 PM",
+    when: "Thursday, 25 Feb 2027\n6 PM",
     where: "Sindhoor Convention Hall, JP Nagar",
   },
 ];
@@ -62,14 +62,14 @@ const DECEMBER_3_EVENTS: WeddingEvent[] = [
     id: "devarasamaradhane",
     icon: "🪔",
     name: "Devarasamaradhane",
-    when: "Thursday, 3 Dec 2026\n9:30 AM",
+    when: "Thursday, 25 Feb 2027\n9:30 AM",
     where: "313, SMR Vinay Harmony, Banaswadi Main Road",
   },
   {
     id: "mehendi",
     icon: "🌿",
     name: "Mehendi",
-    when: "Thursday, 3 Dec 2026\n3 PM",
+    when: "Thursday, 25 Feb 2027\n3 PM",
     where: "313, SMR Vinay Harmony, Banaswadi Main Road",
   },
 ];
@@ -170,7 +170,7 @@ export type GuestTier =
  *   Sangeeth + Muhurtham + Reception only →  …/invitation/#smr26
  *   No Varapooje      →  …/invitation/#hb3nx  (Haldi, Sangeeth, Muhurtham, Reception)
  *   All events, including Dec 3 →  …/invitation/#dec3
- *   Dec 3, 5 & 6 events (no Haldi) →  …/invitation/#dec356
+ *   Dec 3, 5 & 6 events (no Haldi) →  …/invitation/#feb2725
  */
 export const GUEST_TOKENS: Record<string, GuestTier> = {
   xk9mv: "all",
@@ -180,7 +180,7 @@ export const GUEST_TOKENS: Record<string, GuestTier> = {
   smr26: "sangeeth-muhurtham-reception",
   hb3nx: "no-varapooje",
   dec3: "dec-3",
-  dec356: "dec-3-5-6",
+  feb2725: "dec-3-5-6",
 };
 
 export function getEventsForTier(tier: GuestTier): WeddingEvent[] {

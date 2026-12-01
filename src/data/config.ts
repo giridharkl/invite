@@ -13,12 +13,12 @@ export const COUPLE = {
 
 export const WEDDING = {
   /** Displayed in the hero section */
-  dateLabel: "5th & 6th December 2026",
+  dateLabel: "25th February 2027",
   /** Shown instead when the guest is only invited to wedding-day events */
   weddingDayLabel: "25th February 2027",
   venue: "Neela Convention Hall, Hoskur, Bengaluru",
   /** ISO 8601 with IST (+05:30) — drives the countdown timer */
-  muhurthamISO: "2026-12-06T00:00:00+05:30",
+  muhurthamISO: "2027-02-25T08:44:00+05:30",
   countdownLabel: "25th February 2027",
 };
 

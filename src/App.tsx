@@ -14,9 +14,6 @@ import Lightbox from "./components/lightbox/Lightbox";
 import NotInvited from "./components/NotInvited";
 import { WEDDING } from "./data/config";
 
-const WEDDING_DAY_EVENT_IDS = new Set(["muhurtham", "reception"]);
-const DECEMBER_3_EVENT_IDS = new Set(["devarasamaradhane", "mehendi"]);
-
 export default function App() {
   const events = useMemo(() => {
     const token = window.location.hash.replace("#", "");
@@ -53,19 +50,11 @@ export default function App() {
   // All hooks must run before this — early return happens after
   if (!events) return <NotInvited />;
 
-  const includesDecember3Events = events.some((e) =>
-    DECEMBER_3_EVENT_IDS.has(e.id),
+  const includesDecember3Events = events.some((event) =>
+    ["devarasamaradhane", "mehendi"].includes(event.id),
   );
-  const includesHaldi = events.some((e) => e.id === "haldi");
-  const dateLabel = includesDecember3Events
-    ? includesHaldi
-      ? "29th November, 3rd, 5th & 6th December 2026"
-      : "3rd, 5th & 6th December 2026"
-    : includesHaldi
-      ? "29th November, 5th & 6th December 2026"
-      : events.every((e) => WEDDING_DAY_EVENT_IDS.has(e.id))
-        ? WEDDING.weddingDayLabel
-        : WEDDING.dateLabel;
+  const includesHaldi = events.some((event) => event.id === "haldi");
+  const dateLabel = WEDDING.dateLabel;
   const venueLabel = includesDecember3Events
     ? "Multiple venues"
     : includesHaldi
