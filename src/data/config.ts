@@ -2,12 +2,12 @@
 
 export const COUPLE = {
   bride: {
-    name: "Swetha S",
-    parents: "Daughter of Smt. Sujatha S & Sri. K. Swaminathan",
+    name: "Shreyas Giridhar",
+    parents: "Son of Smt. Rashmi & Sri. Giridhar",
   },
   groom: {
-    name: "Akshith G",
-    parents: "Son of Smt. Shanthalakshmi G & Sri. S. Gunasheelan",
+    name: "SriLakshmi",
+    parents: "Daughter of Smt. Vindhya & Sri. R. Satish",
   },
 };
 
@@ -15,15 +15,15 @@ export const WEDDING = {
   /** Displayed in the hero section */
   dateLabel: "5th & 6th December 2026",
   /** Shown instead when the guest is only invited to wedding-day events */
-  weddingDayLabel: "6th December 2026",
-  venue: "Sindhoor Convention Hall, JP Nagar, Bengaluru",
+  weddingDayLabel: "25th February 2027",
+  venue: "Neela Convention Hall, Hoskur, Bengaluru",
   /** ISO 8601 with IST (+05:30) — drives the countdown timer */
   muhurthamISO: "2026-12-06T00:00:00+05:30",
-  countdownLabel: "6th December 2026",
+  countdownLabel: "25th February 2027",
 };
 
 export const HERO = {
-  eyebrow: "திருமண அழைப்பு · ವಿವಾಹ ಆಮಂತ್ರಣ · Wedding Invitation",
+  eyebrow: "ವಿವಾಹ ಆಮಂತ್ರಣ · Wedding Invitation",
   tagline: "With the blessings of our families",
   sub: "request the honour of your presence",
 };
