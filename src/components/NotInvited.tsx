@@ -50,7 +50,7 @@ export default function NotInvited() {
         </div>
 
         <h1 className="ni-title">
-          <span className="ni-title-top">Swetha &amp; Akshith</span>
+          <span className="ni-title-top">Shreyas &amp; SriLakshmi</span>
           <span className="ni-title-divider">— ✦ —</span>
           <span className="ni-title-bottom">Wedding Celebration</span>
         </h1>
