@@ -21,24 +21,10 @@ export interface ScratchTheme {
 
 const EXISTING_EVENTS: WeddingEvent[] = [
   {
-    id: "haldi",
-    icon: "🌻",
-    name: "Haldi",
-    when: "Thursday, 25 Feb 2027\n10 AM – 3 PM",
-    where: "The backyard, Farmhouse Collective",
-  },
-  {
     id: "varapooje",
     icon: "🪔",
     name: "Varapooje",
-    when: "Thursday, 25 Feb 2027\n11 AM",
-    where: "Sindhoor Convention Hall, JP Nagar",
-  },
-  {
-    id: "sangeeth",
-    icon: "🎶",
-    name: "Sangeeth",
-    when: "Thursday, 25 Feb 2027\n5 PM",
+    when: "Thursday, 23 Feb 2027\n11 AM",
     where: "Sindhoor Convention Hall, JP Nagar",
   },
   {
@@ -75,9 +61,9 @@ const DECEMBER_3_EVENTS: WeddingEvent[] = [
 ];
 
 export const ALL_EVENTS: WeddingEvent[] = [
-  ...EXISTING_EVENTS.slice(0, 1),
-  ...DECEMBER_3_EVENTS,
-  ...EXISTING_EVENTS.slice(1),
+  ...EXISTING_EVENTS.slice(0, 2),
+  //...DECEMBER_3_EVENTS,
+  //...EXISTING_EVENTS.slice(1),
 ];
 
 export interface EventInfoSection {
