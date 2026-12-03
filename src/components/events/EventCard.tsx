@@ -59,7 +59,17 @@ export default function EventCard({
       </div>
 
       <div className="event-body">
-        <h3 className="event-name">{event.name}</h3>
+        <h3 className="event-name">
+          {event.id === "satyanarayana-pooja" ? (
+            <>
+              Satyanarayana
+              <br />
+              Pooja
+            </>
+          ) : (
+            event.name
+          )}
+        </h3>
         <p className="event-when">{event.when}</p>
         <p className="event-where">{event.where}</p>
         <button

@@ -58,7 +58,7 @@ export default function App() {
   const venueLabel = includesDecember3Events
     ? "Multiple venues"
     : includesHaldi
-      ? "Farmhouse Collective & Sindhoor Convention Hall, JP Nagar, Bengaluru"
+      ? "Farmhouse Collective"
       : WEDDING.venue;
 
   return (

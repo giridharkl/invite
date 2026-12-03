@@ -571,7 +571,8 @@ body.revealed #invitation {
   color: var(--gold);
   letter-spacing: 0.3em;
   text-transform: uppercase;
-  font-size: clamp(0.65rem, 2vw, 0.85rem);
+  font-size: clamp(0.8rem, 2vw, 1rem);
+  font-weight: 700;
   margin-bottom: 1.6rem;
 }
 
@@ -1337,15 +1338,11 @@ body.lb-open .scroll-hint {
 
 .event-name {
   font-family: "Marcellus", serif;
-  /* Shrink the title on narrow screens so the longest single word
-     ("Muhurtham" ~126px at 1.35rem) fits inside the event box with
-     breathing room, instead of touching the edge. min() keeps the full
-     1.35rem on desktop; 4.6vw ≈ 16.5px at 360px and leaves a margin.
-     Never break a word mid-way. */
   font-size: min(1.35rem, 4.6vw);
   color: var(--maroon);
   letter-spacing: 0.04em;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .event-when {
@@ -1684,6 +1681,25 @@ body.lb-open .scroll-hint {
   color: var(--maroon-soft);
 }
 
+.footer-complements {
+  margin-top: 2rem;
+}
+
+.footer-complements h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.footer-complements ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
 /* ============ Responsive ============ */
 
 /* Very small phones (under 360px) */
@@ -1732,7 +1748,7 @@ body.lb-open .scroll-hint {
   }
   .eyebrow {
     letter-spacing: 0.18em;
-    font-size: 0.62rem;
+    font-size: 0.75rem;
   }
   .date-big {
     font-size: 1.2rem;

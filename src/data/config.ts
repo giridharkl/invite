@@ -32,6 +32,8 @@ export const FOOTER = {
   blessing: "We can't wait to celebrate with you",
 };
 
+export const BEST_COMPLEMENTS = ["Dr. Narahari Rao", "Varchas Giridhar"];
+
 export interface Venue {
   icon: string;
   name: string;
@@ -59,14 +61,5 @@ export const LOCATIONS: Venue[] = [
     mapsUrl: "https://maps.app.goo.gl/7zsbgNQcQXZoHj9M7",
     note: "This location is only for Devarasamaradhane and Mehendi",
     eventIds: ["devarasamaradhane"],
-  },
-  {
-    icon: "🕉️",
-    name: "Sindhoor Convention Hall, JP Nagar",
-    mapsUrl: "https://maps.app.goo.gl/Qy5D7nMYAL3TUuev5",
-    parking: "Car parking available",
-    transit:
-      "6 minute walk from Jaya Prakash Nagar metro station (J.P. Nagar metro)",
-    eventIds: ["varapooje", "muhurtham", "reception"],
   },
 ];

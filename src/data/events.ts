@@ -24,29 +24,36 @@ const EXISTING_EVENTS: WeddingEvent[] = [
     id: "devarasamaradhane",
     icon: "🪔",
     name: "Devarasamaradhane",
-    when: "Thursday, 23 Feb 2027\n9:30 AM",
+    when: "Thursday, 22 Feb 2027\n9:30 AM",
     where: "313, SMR Vinay Harmony, Banaswadi Main Road",
   },
   {
     id: "varapooje",
     icon: "🪔",
     name: "Varapooje",
-    when: "Thursday, 23 Feb 2027\n11 AM",
-    where: "Sindhoor Convention Hall, JP Nagar",
+    when: "Thursday, 24 Feb 2027\n11 AM",
+    where: "Neela Convention Hall, Hoskur, Bengaluru",
   },
   {
     id: "muhurtham",
     icon: "🕉️",
     name: "Muhurtham",
     when: "Thursday, 25 Feb 2027\nOonjal Ceremony · 6:30 AM\nMuhurtham · 8:44 AM",
-    where: "Sindhoor Convention Hall, JP Nagar",
+    where: "Neela Convention Hall, Hoskur, Bengaluru",
   },
   {
     id: "reception",
     icon: "✨",
     name: "Reception",
     when: "Thursday, 25 Feb 2027\n6 PM",
-    where: "Sindhoor Convention Hall, JP Nagar",
+    where: "Neela Convention Hall, Hoskur, Bengaluru",
+  },
+  {
+    id: "satyanarayana-pooja",
+    icon: "✨",
+    name: "Satyanarayana Pooja",
+    when: "Thursday, 26 Feb 2027\n6 PM",
+    where: "Neela Convention Hall, Hoskur, Bengaluru",
   },
 ];
 
@@ -68,7 +75,7 @@ const EXISTING_EVENTS: WeddingEvent[] = [
 ];*/
 
 export const ALL_EVENTS: WeddingEvent[] = [
-  ...EXISTING_EVENTS.slice(0, 2)
+  ...EXISTING_EVENTS
   /*...DECEMBER_3_EVENTS,
   ...EXISTING_EVENTS.slice(1),*/
 ];
@@ -241,6 +248,11 @@ export const SCRATCH_THEMES: Record<string, ScratchTheme> = {
     curtain: true,
     stops: ["#8e1e2c", "#6b0f1a", "#4a0810"],
     hint: "Tap to part the curtains",
+  },
+  "satyanarayana-pooja": {
+    stops: ["#d6a53a", "#bd8424", "#98611a"],
+    speck: [170, 125, 35],
+    hint: "Rub to reveal",
   },
 };
 
