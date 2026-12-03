@@ -2,12 +2,12 @@
 
 export const COUPLE = {
   bride: {
-    name: "Shreyas Giridhar",
-    parents: "Son of Smt. Rashmi & Sri. Giridhar",
-  },
-  groom: {
     name: "SriLakshmi",
     parents: "Daughter of Smt. Vindhya & Sri. R. Satish",
+  },
+  groom: {
+    name: "Shreyas Giridhar",
+    parents: "Son of Smt. Rashmi & Sri. Giridhar",
   },
 };
 
@@ -25,7 +25,7 @@ export const WEDDING = {
 export const HERO = {
   eyebrow: "ವಿವಾಹ ಆಮಂತ್ರಣ · Wedding Invitation",
   tagline: "With the blessings of our families",
-  sub: "request the honour of your presence",
+  sub: "Request the honour of your presence",
 };
 
 export const FOOTER = {
@@ -47,26 +47,26 @@ export interface Venue {
 export const LOCATIONS: Venue[] = [
   {
     icon: "🌻",
-    name: "Farmhouse Collective",
-    mapsUrl: "https://maps.app.goo.gl/f2Mi1Z8zpZ9WBXFC7?g_st=ic",
+    name: "Neela Convention Hall",
+    mapsUrl: "https://maps.app.goo.gl/Qy5D7nMYAL3TUuev5",
     parking: "Car parking available",
-    note: "This location is only for the Haldi event",
-    eventIds: ["haldi"],
+    note: "This location is marriage event",
+    eventIds: ["varapooje"],
   },
   {
     icon: "🪔",
-    name: "313, SMR Vinay Harmony, Banaswadi Main Road",
-    mapsUrl: "https://maps.app.goo.gl/3ARZkFiycdASBKD6A",
+    name: "1134, 4th Cross, 1A Main Road, 2nd Railway Parallel Road, KS Town, Bengaluru",
+    mapsUrl: "https://maps.app.goo.gl/7zsbgNQcQXZoHj9M7",
     note: "This location is only for Devarasamaradhane and Mehendi",
-    eventIds: ["devarasamaradhane", "mehendi"],
+    eventIds: ["devarasamaradhane"],
   },
   {
     icon: "🕉️",
     name: "Sindhoor Convention Hall, JP Nagar",
-    mapsUrl: "https://maps.app.goo.gl/qe7bHGDuDVBc78yL8?g_st=ic",
-    parking: "Valet parking available",
+    mapsUrl: "https://maps.app.goo.gl/Qy5D7nMYAL3TUuev5",
+    parking: "Car parking available",
     transit:
       "6 minute walk from Jaya Prakash Nagar metro station (J.P. Nagar metro)",
-    eventIds: ["varapooje", "sangeeth", "muhurtham", "reception"],
+    eventIds: ["varapooje", "muhurtham", "reception"],
   },
 ];

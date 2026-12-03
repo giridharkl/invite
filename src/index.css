@@ -567,7 +567,7 @@ body.revealed #invitation {
 }
 
 .eyebrow {
-  font-family: "Marcellus", serif;
+  font-family: "Noto Serif Kannada", "Marcellus", serif;
   color: var(--gold);
   letter-spacing: 0.3em;
   text-transform: uppercase;
@@ -1443,7 +1443,7 @@ body.lb-open .scroll-hint {
   opacity: 1;
 }
 
-.info-backdrop {
+.info_backdrop {
   position: fixed;
   inset: 0;
   background: rgba(43, 12, 16, 0.78);
