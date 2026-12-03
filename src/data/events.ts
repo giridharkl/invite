@@ -21,6 +21,13 @@ export interface ScratchTheme {
 
 const EXISTING_EVENTS: WeddingEvent[] = [
   {
+    id: "devarasamaradhane",
+    icon: "🪔",
+    name: "Devarasamaradhane",
+    when: "Thursday, 23 Feb 2027\n9:30 AM",
+    where: "313, SMR Vinay Harmony, Banaswadi Main Road",
+  },
+  {
     id: "varapooje",
     icon: "🪔",
     name: "Varapooje",
@@ -43,7 +50,7 @@ const EXISTING_EVENTS: WeddingEvent[] = [
   },
 ];
 
-const DECEMBER_3_EVENTS: WeddingEvent[] = [
+/*const DECEMBER_3_EVENTS: WeddingEvent[] = [
   {
     id: "devarasamaradhane",
     icon: "🪔",
@@ -58,12 +65,12 @@ const DECEMBER_3_EVENTS: WeddingEvent[] = [
     when: "Thursday, 25 Feb 2027\n3 PM",
     where: "313, SMR Vinay Harmony, Banaswadi Main Road",
   },
-];
+];*/
 
 export const ALL_EVENTS: WeddingEvent[] = [
-  ...EXISTING_EVENTS.slice(0, 2),
-  //...DECEMBER_3_EVENTS,
-  //...EXISTING_EVENTS.slice(1),
+  ...EXISTING_EVENTS.slice(0, 2)
+  /*...DECEMBER_3_EVENTS,
+  ...EXISTING_EVENTS.slice(1),*/
 ];
 
 export interface EventInfoSection {
