@@ -33,6 +33,12 @@ export default function Location({ events }: Props) {
               {venue.icon}
             </div>
             <h3 className="location-name">{venue.name}</h3>
+            {venue.venueName && (
+              <p className="location-venue-name">{venue.venueName}</p>
+            )}
+            {venue.address && (
+              <p className="location-address">{venue.address}</p>
+            )}
             <a
               className="location-link"
               href={venue.mapsUrl}

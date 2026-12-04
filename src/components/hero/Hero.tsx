@@ -26,7 +26,9 @@ export default function Hero({
       </div>
 
       <p ref={eyebrow.ref} className={`eyebrow ${eyebrow.cls}`}>
-        {HERO.eyebrow}
+        <span className="eyebrow-kannada">{HERO.eyebrowKannada}</span>
+        <span aria-hidden="true"> · </span>
+        <span className="eyebrow-english">{HERO.eyebrowEnglish}</span>
       </p>
 
       <p ref={tagline.ref} className={`hero-line ${tagline.cls}`}>

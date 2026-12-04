@@ -568,12 +568,16 @@ body.revealed #invitation {
 
 .eyebrow {
   font-family: "Noto Serif Kannada", "Marcellus", serif;
-  color: var(--gold);
+  color: var(--green);
   letter-spacing: 0.3em;
   text-transform: uppercase;
   font-size: clamp(0.8rem, 2vw, 1rem);
   font-weight: 700;
   margin-bottom: 1.6rem;
+}
+
+.eyebrow-english {
+  color: var(--green);
 }
 
 .hero-line {
@@ -1615,6 +1619,13 @@ body.lb-open .scroll-hint {
   letter-spacing: 0.03em;
 }
 
+.location-venue-name {
+  font-family: "Marcellus", serif;
+  font-size: 1.35rem;
+  color: var(--maroon);
+  letter-spacing: 0.03em;
+}
+
 .location-link {
   display: inline-block;
   margin-top: 0.3rem;
@@ -1651,6 +1662,14 @@ body.lb-open .scroll-hint {
   font-style: italic;
   color: var(--maroon-soft);
   margin-top: 0.3rem;
+}
+
+.location-address {
+  max-width: 260px;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: var(--ink);
+  text-align: center;
 }
 
 /* ============ Footer ============ */
