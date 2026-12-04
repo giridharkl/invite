@@ -147,67 +147,8 @@ export const CARD_MESSAGES: Record<string, string> = {
   sangeeth: "Dance the night away at our Sangeeth",
   muhurtham: "Witness us tie the knot at our Muhurtham",
   reception: "Celebrate with us at our Reception",
+  "satyanarayana-pooja": "Join us for Satyanarayana Pooja",
 };
-
-// ─── Guest tiers ─────────────────────────────────────────────────────────────
-
-export type GuestTier =
-  | "all"
-  | "no-haldi"
-  | "core"
-  | "muhurtham-reception"
-  | "sangeeth-muhurtham-reception"
-  | "no-varapooje"
-  | "dec-3"
-  | "dec-3-5-6";
-
-/**
- * Share the matching URL hash with each guest group:
- *   All events        →  …/invitation/#xk9mv
- *   No Haldi          →  …/invitation/#qn7pt
- *   Core only         →  …/invitation/#rz4bw  (no Haldi, no Varapooje)
- *   Muhurtham + Reception only →  …/invitation/#wt5jc
- *   Sangeeth + Muhurtham + Reception only →  …/invitation/#smr26
- *   No Varapooje      →  …/invitation/#hb3nx  (Haldi, Sangeeth, Muhurtham, Reception)
- *   All events, including Dec 3 →  …/invitation/#dec3
- *   Dec 3, 5 & 6 events (no Haldi) →  …/invitation/#feb2725
- */
-export const GUEST_TOKENS: Record<string, GuestTier> = {
-  xk9mv: "all",
-  qn7pt: "no-haldi",
-  rz4bw: "core",
-  wt5jc: "muhurtham-reception",
-  smr26: "sangeeth-muhurtham-reception",
-  hb3nx: "no-varapooje",
-  dec3: "dec-3",
-  feb2725: "dec-3-5-6",
-};
-
-export function getEventsForTier(tier: GuestTier): WeddingEvent[] {
-  if (tier === "dec-3") return ALL_EVENTS;
-  if (tier === "dec-3-5-6")
-    return ALL_EVENTS.filter((event) => event.id !== "haldi");
-  if (tier === "no-haldi")
-    return EXISTING_EVENTS.filter((e) => e.id !== "haldi");
-  if (tier === "core")
-    return EXISTING_EVENTS.filter(
-      (e) => e.id !== "haldi" && e.id !== "varapooje",
-    );
-  if (tier === "muhurtham-reception")
-    return EXISTING_EVENTS.filter(
-      (e) => e.id === "muhurtham" || e.id === "reception",
-    );
-  if (tier === "sangeeth-muhurtham-reception")
-    return EXISTING_EVENTS.filter(
-      (e) =>
-        e.id === "sangeeth" ||
-        e.id === "muhurtham" ||
-        e.id === "reception",
-    );
-  if (tier === "no-varapooje")
-    return EXISTING_EVENTS.filter((e) => e.id !== "varapooje");
-  return EXISTING_EVENTS;
-}
 
 /** Resolved Vite asset URLs — swap images in src/assets/cards/ */
 export const CARD_IMAGES: Partial<Record<string, string>> = CARD_IMAGE_URLS;
@@ -279,3 +220,53 @@ export const CARD_SVG_ART: Partial<Record<string, string>> = {
     <path d="M88 47 l1.5 4.5 l4.5 1.5 l-4.5 1.5 l-1.5 4.5 l-1.5 -4.5 l-4.5 -1.5 l4.5 -1.5 Z" fill="#C9A227"/>
   </svg>`,
 };
+
+// ─── Guest tiers ─────────────────────────────────────────────────────────────
+
+export type GuestTier =
+  | "all"
+  | "no-haldi"
+  | "core"
+  | "muhurtham-reception"
+  | "sangeeth-muhurtham-reception"
+  | "no-varapooje"
+  | "dec-3"
+  | "dec-3-5-6";
+
+/** Share the matching URL hash with each guest group. */
+export const GUEST_TOKENS: Record<string, GuestTier> = {
+  xk9mv: "all",
+  qn7pt: "no-haldi",
+  rz4bw: "core",
+  wt5jc: "muhurtham-reception",
+  smr26: "sangeeth-muhurtham-reception",
+  hb3nx: "no-varapooje",
+  dec3: "dec-3",
+  feb2725: "dec-3-5-6",
+};
+
+export function getEventsForTier(tier: GuestTier): WeddingEvent[] {
+  if (tier === "dec-3") return ALL_EVENTS;
+  if (tier === "dec-3-5-6")
+    return ALL_EVENTS.filter((event) => event.id !== "haldi");
+  if (tier === "no-haldi")
+    return EXISTING_EVENTS.filter((event) => event.id !== "haldi");
+  if (tier === "core")
+    return EXISTING_EVENTS.filter(
+      (event) => event.id !== "haldi" && event.id !== "varapooje",
+    );
+  if (tier === "muhurtham-reception")
+    return EXISTING_EVENTS.filter(
+      (event) => event.id === "muhurtham" || event.id === "reception",
+    );
+  if (tier === "sangeeth-muhurtham-reception")
+    return EXISTING_EVENTS.filter(
+      (event) =>
+        event.id === "sangeeth" ||
+        event.id === "muhurtham" ||
+        event.id === "reception",
+    );
+  if (tier === "no-varapooje")
+    return EXISTING_EVENTS.filter((event) => event.id !== "varapooje");
+  return EXISTING_EVENTS;
+}
