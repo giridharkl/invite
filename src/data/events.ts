@@ -23,9 +23,9 @@ const EXISTING_EVENTS: WeddingEvent[] = [
   {
     id: "devarasamaradhane",
     icon: "🪔",
-    name: "Devarasamaradhane",
-    when: "Thursday, 22 Feb 2027\n9:30 AM",
-    where: "313, SMR Vinay Harmony, Banaswadi Main Road",
+    name: "Devara Samaradhane",
+    when: "Monday, 22 Feb 2027\n10:30 AM",
+    where: "1134, 4th Cross, 1A Main Road, 2nd Railway Parallel Road, KS Town, Bengaluru",
   },
   {
     id: "varapooje",

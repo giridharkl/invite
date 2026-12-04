@@ -60,7 +60,7 @@ export default function GateOverlay({ onOpen, onClosed }: Props) {
         }}
       >
         <span className="seal-ring">
-          <img className="seal-logo" src={logoSrc} alt="S & A" />
+          <img className="seal-logo" src={logoSrc} alt="S & L" />
         </span>
       </button>
 
