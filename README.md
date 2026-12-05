@@ -1,4 +1,4 @@
-# 💍 Swetha & Akshith — Wedding Invitation
+# 💍 Shreyas Giridhar & SriLakshmi — Wedding Invitation
 
 A digital wedding invitation built with React, TypeScript, and Vite.
 
