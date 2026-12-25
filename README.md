@@ -6,21 +6,19 @@ A digital wedding invitation built with React, TypeScript, and Vite.
 
 - Animated gate reveal & curtain lightbox on first visit
 - Live countdown timer to the Muhurtham (25th February 2027)
-- Full event timeline — Haldi, Varapooje, Sangeeth, Muhurtham, Reception
+- Event timeline — Devara Samaradhane, Varapooje, Muhurtham, Reception, Satyanarayana Pooja
 - Falling petals and ambient audio
 - Fully responsive for mobile guests
 
 ## 📅 Events
 
-| Event        | Date & Time                                                  | Venue                              |
-| ------------ | ------------------------------------------------------------ | ---------------------------------- |
-| 🌻 Haldi     | Thu, 25 Feb 2027 · 10 AM – 3 PM                              | The backyard, Farmhouse Collective |
-| 🪔 Devarasamaradhane | Thu, 25 Feb 2027 · 9:30 AM | 313, SMR Vinay Harmony, Banaswadi Main Road |
-| 🌿 Mehendi | Thu, 25 Feb 2027 · 3 PM | 313, SMR Vinay Harmony, Banaswadi Main Road |
-| 🪔 Varapooje | Thu, 25 Feb 2027 · 11 AM                                      | Sindhoor Convention Hall, JP Nagar |
-| 🎶 Sangeeth  | Thu, 25 Feb 2027 · 5 PM                                       | Sindhoor Convention Hall, JP Nagar |
-| 🕉️ Muhurtham | Thu, 25 Feb 2027 · Oonjal Ceremony 6:30 AM, Muhurtham 8:44 AM | Sindhoor Convention Hall, JP Nagar |
-| ✨ Reception | Thu, 25 Feb 2027 · 6 PM                                       | Sindhoor Convention Hall, JP Nagar |
+| Event | Date & Time | Venue & Address |
+| ----- | ----------- | --------------- |
+| 🪔 Devara Samaradhane | 22 Feb 2027 · 10:30 AM | 1134, 4th Cross, 1A Main Road, 2nd Railway Parallel Road, KS Town, Bengaluru |
+| 🪔 Varapooje | 24 Feb 2027 · 11 AM | Neela Convention Hall, Hoskur, Bengaluru |
+| 🕉️ Muhurtham | 25 Feb 2027 · Oonjal Ceremony 6:30 AM, Muhurtham 8:44 AM | Neela Convention Hall, Hoskur, Bengaluru |
+| ✨ Reception | 25 Feb 2027 · 6 PM | Neela Convention Hall, Hoskur, Bengaluru |
+| ✨ Satyanarayana Pooja | 26 Feb 2027 · 6 PM | Neela Convention Hall, Hoskur, Bengaluru |
 
 ## 🧱 Tech Stack
 
@@ -47,7 +45,7 @@ src/
 
 ## 🎟️ Guest Tiers
 
-Each guest group is given a unique hash token that decides which events they see (e.g. all events, no Haldi, core events only, or just Muhurtham + Reception). Tiers and their tokens are defined in `src/data/events.ts`. For Devarasamaradhane and Mehendi on Dec 3 plus all Dec 5 and Dec 6 events (excluding Haldi), share the invitation URL with `#feb2725`.
+Each guest group is assigned a URL hash token that determines which events they see. Guest tiers and their tokens are defined in `src/data/events.ts`.
 
 ## 🛠 Local Development
 
