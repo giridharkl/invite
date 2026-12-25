@@ -31,14 +31,14 @@ const EXISTING_EVENTS: WeddingEvent[] = [
     id: "varapooje",
     icon: "🪔",
     name: "Varapooje",
-    when: "Thursday, 24 Feb 2027\n11 AM",
+    when: "Wednesday, 24 Feb 2027\n6:30 PM onwards",
     where: "Neela Convention Hall, Hoskur, Bengaluru",
   },
   {
     id: "muhurtham",
     icon: "🕉️",
     name: "Muhurtham",
-    when: "Thursday, 25 Feb 2027\nOonjal Ceremony · 6:30 AM\nMuhurtham · 8:44 AM",
+    when: "Thursday, 25 Feb 2027\nMuhurtham · 11:45 AM–12:30 PM",
     where: "Neela Convention Hall, Hoskur, Bengaluru",
   },
   {
@@ -51,8 +51,8 @@ const EXISTING_EVENTS: WeddingEvent[] = [
   {
     id: "satyanarayana-pooja",
     icon: "✨",
-    name: "Satyanarayana Pooja",
-    when: "Thursday, 26 Feb 2027\n6 PM",
+    name: "Sathyanarayana Pooja",
+    when: "Friday, 26 Feb 2027\n10:30 AM onwards",
     where: "Neela Convention Hall, Hoskur, Bengaluru",
   },
 ];
@@ -111,6 +111,10 @@ export const EVENT_INFO: Record<string, string[]> = {
     "An evening to celebrate the newlyweds with everyone we love. The formalities are behind us, so it's time to relax, catch up with family and friends, and simply enjoy the evening.",
     "Good food, happy conversations, lots of pictures, and plenty of blessings. A celebration of this new chapter with everyone who made the journey special.",
   ],
+  "satyanarayana-pooja": [
+    "A sacred ritual to invoke the blessings of the divine for the newlyweds. The ceremony is filled with prayers, hymns, and a deep sense of spiritual connection.",
+    "It's a time to reflect on the journey so far and to seek guidance for the path ahead. A moment of peace and devotion in the midst of all the celebrations.",
+  ],
 };
 
 /** Multi-part rituals shown as sections inside a single event's modal */
@@ -147,7 +151,7 @@ export const CARD_MESSAGES: Record<string, string> = {
   sangeeth: "Dance the night away at our Sangeeth",
   muhurtham: "Witness us tie the knot at our Muhurtham",
   reception: "Celebrate with us at our Reception",
-  "satyanarayana-pooja": "Join us for Satyanarayana Pooja",
+  "satyanarayana-pooja": "Join us for Sathyanarayana Pooja",
 };
 
 /** Resolved Vite asset URLs — swap images in src/assets/cards/ */

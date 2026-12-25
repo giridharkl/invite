@@ -15,10 +15,10 @@ A digital wedding invitation built with React, TypeScript, and Vite.
 | Event | Date & Time | Venue & Address |
 | ----- | ----------- | --------------- |
 | 🪔 Devara Samaradhane | 22 Feb 2027 · 10:30 AM | 1134, 4th Cross, 1A Main Road, 2nd Railway Parallel Road, KS Town, Bengaluru |
-| 🪔 Varapooje | 24 Feb 2027 · 11 AM | Neela Convention Hall, Hoskur, Bengaluru |
-| 🕉️ Muhurtham | 25 Feb 2027 · Oonjal Ceremony 6:30 AM, Muhurtham 8:44 AM | Neela Convention Hall, Hoskur, Bengaluru |
+| 🪔 Varapooje | 24 Feb 2027 · 6:30 PM onwards | Neela Convention Hall, Hoskur, Bengaluru |
+| 🕉️ Muhurtham | 25 Feb 2027 · Muhurtham 11:45 AM–12:30 PM | Neela Convention Hall, Hoskur, Bengaluru |
 | ✨ Reception | 25 Feb 2027 · 6 PM | Neela Convention Hall, Hoskur, Bengaluru |
-| ✨ Satyanarayana Pooja | 26 Feb 2027 · 6 PM | Neela Convention Hall, Hoskur, Bengaluru |
+| ✨ Sathyanarayana Pooja | 26 Feb 2027 · 10:30 AM onwards | Neela Convention Hall, Hoskur, Bengaluru |
 
 ## 🧱 Tech Stack
 

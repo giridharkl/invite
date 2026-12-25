@@ -18,7 +18,7 @@ export const WEDDING = {
   weddingDayLabel: "25th February 2027",
   venue: "Neela Convention Hall, Hoskur, Bengaluru",
   /** ISO 8601 with IST (+05:30) — drives the countdown timer */
-  muhurthamISO: "2027-02-25T08:44:00+05:30",
+  muhurthamISO: "2027-02-25T11:45:00+05:30",
   countdownLabel: "25th February 2027",
 };
 

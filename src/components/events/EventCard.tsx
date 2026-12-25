@@ -62,7 +62,7 @@ export default function EventCard({
         <h3 className="event-name">
           {event.id === "satyanarayana-pooja" ? (
             <>
-              Satyanarayana
+              Sathyanarayana
               <br />
               Pooja
             </>
